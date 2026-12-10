@@ -1,0 +1,55 @@
+<!--Assignment  : Web Development Final
+    Description : A website that explains the Legend of Zelda timeline
+    Author      : Derek Nelson
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=450">
+        <title>The Legend of Zelda Timeline</title>
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <div class="banner">
+            <div>The Legend of Zelda Timeline</div>
+            <a class="link" id="all-games" href="all_games.html">All Legend of Zelda Games</a>
+        </div>
+        <nav>
+            <ul class="nav-container">
+                <li><a class="link" href="index.html">Unified</a></li>
+                <li><a class="link" href="child.html" style="background-color: var(--dark-green);">Child</a></li>
+                <li class="menu"><a class="link">Adult</a>
+                    <ul class="submenu">
+                        <li><a class="link" href="adult.html">Victorious</a></li>
+                        <li><a class="link" href="adult_defeated.html">Defeated</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <p class="timeline-description">
+                This branch begins after the Hero of Time defeats Ganondorf and is sent back to his childhood by Princess Zelda. By warning the Royal Family of Ganondorf's plot before it begins, Link alters the past and prevents the Sacred Realm from being breached, leading to a timeline where link travels to other lands.
+            </p>
+        </nav>
+        <div  class="main">
+            <div class="main-container">
+                <div class="left-box">
+                    <ul>
+                        <li><button id="Majora'sMask">Majora's Mask</button></li>
+                        <li><button id="TwilightPrincess">Twilight Princess</button></li>
+                        <li><button id="FourSwordsAdventures">Four Swords Adventures</button></li>
+                    </ul>
+                </div>
+                <div class="right-box">
+                    <div id="game-image" alt="Image of selected Zelda game"></div>
+                    <p id="game-paragraph">
+                        Text to be replaced
+                    </p>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

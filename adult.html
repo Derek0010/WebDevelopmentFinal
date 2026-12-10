@@ -1,0 +1,55 @@
+<!--Assignment  : Web Development Final
+    Description : A website that explains the Legend of Zelda timeline
+    Author      : Derek Nelson
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=450">
+        <title>The Legend of Zelda Timeline</title>
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <div class="banner">
+            <div>The Legend of Zelda Timeline</div>
+            <a class="link" id="all-games" href="all_games.html">All Legend of Zelda Games</a>
+        </div>
+        <nav>
+            <ul class="nav-container">
+                <li><a class="link" href="index.html">Unified</a></li>
+                <li><a class="link" href="child.html">Child</a></li>
+                <li class="menu" ><a class="link" style="background-color: var(--dark-green);">Adult</a>
+                    <ul class="submenu">
+                        <li><a class="link" href="adult.html" style="background-color: var(--dark-green);">Victorious</a></li>
+                        <li><a class="link" href="adult_defeated.html">Defeated</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <p class="timeline-description">
+                This branch continues in the future where the adult Hero of Time defeated and sealed Ganondorf away, before being sent back to his own time. Left without a hero when Ganondorf eventually breaks free, Hyrule is flooded by the goddesses to protect its people, transforming the kingdom into the Great Sea.
+            </p>
+        </nav>
+        <div  class="main">
+            <div class="main-container">
+                <div class="left-box">
+                    <ul>
+                        <li><button id="TheWindWaker">The Wind Waker</button></li>
+                        <li><button id="PhantomHourglass">Phantom Hourglass</button></li>
+                        <li><button id="SpiritTracks">Spirit Tracks</button></li>
+                    </ul>
+                </div>
+                <div class="right-box">
+                    <div id="game-image" alt="Image of selected Zelda game"></div>
+                    <p id="game-paragraph">
+                        Text to be replaced
+                    </p>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
