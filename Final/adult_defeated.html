@@ -1,0 +1,61 @@
+<!--Assignment  : Web Development Final
+    Description : A website that explains the Legend of Zelda timeline
+    Author      : Derek Nelson
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=450">
+        <title>The Legend of Zelda Timeline</title>
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <div class="banner">
+            <div>The Legend of Zelda Timeline</div>
+            <a class="link" id="all-games" href="all_games.html">All Legend of Zelda Games</a>
+        </div>
+        <nav>
+            <ul class="nav-container">
+                <li><a class="link" href="index.html">Unified</a></li>
+                <li><a class="link" href="child.html">Child</a></li>
+                <li class="menu"><a class="link" style="background-color: var(--dark-green);">Adult</a>
+                    <ul class="submenu">
+                        <li><a class="link" href="adult.html">Victorious</a></li>
+                        <li><a class="link" href="adult_defeated.html" style="background-color: var(--dark-green);">Defeated</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <p class="timeline-description">
+                In this branch the Hero of Time falls in battle against Ganondorf during the final clash of Ocarina of Time. Though the Seven Sages manage to seal Ganondorf away in the Sacred Realm as a last resort, Hyrule enters an era of decline marked by the Imprisoning War and the repeated return of Ganon.
+            </p>
+        </nav>
+        <div  class="main">
+            <div class="main-container">
+                <div class="left-box">
+                    <ul>
+                        <li><button id="ALinktothePast">A Link to the Past</button></li>
+                        <li><button id="Link'sAwakening">Link's Awakening</button></li>
+                        <li><button id="OracleofAges">Oracle of Ages</button></li>
+                        <li><button id="OracleofSeasons">Oracle of Seasons</button></li>
+                        <li><button id="ALinkBetweenWorlds">A Link Between Worlds</button></li>
+                        <li><button id="TriforceHeros">Triforce Heros</button></li>
+                        <li><button id="EchosofWisdom">Echos of Wisdom</button></li>
+                        <li><button id="TheLegendofZelda">The Legend of Zelda</button></li>
+                        <li><button id="TheLegendofZeldaII">The Legend of Zelda II</button></li>
+                    </ul>
+                </div>
+                <div class="right-box">
+                    <div id="game-image" alt="Image of selected Zelda game"></div>
+                    <p id="game-paragraph">
+                        Text to be replaced
+                    </p>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
