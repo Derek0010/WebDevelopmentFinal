@@ -14,8 +14,6 @@ Note:        AI was used to help create this assignment; however, it was solely 
     --gold: #f0dc5a;
     --gold-dark: #d2ae2e;
     --ink: #0c1a12;
-    --silver: #d9dcd6;
-    --purple: #6b3fa0;
     --green: #9ad88a;
     --bright-green: #a6e57c;
     --dark-green: #528a3f;
@@ -38,10 +36,14 @@ body {
 
 
 #all-games {
-    display: inline-block; /* allows for top and bottom margin */
+    display: block;
+    width: fit-content;
+
+    margin: 1rem auto 0rem auto;
+    padding: 1rem;
+
     font-weight: normal;
     background-color: var(--gold-light);
-    margin-top: 1rem;
 
     border: 3px solid var(--gold);
     border-radius: 8px;
@@ -53,6 +55,8 @@ body {
 }
 
 .banner {
+    display: flex;
+    flex-direction: column;
     background-color: var(--dark-green);
     color: var(--ink);
     font-weight: bold;
